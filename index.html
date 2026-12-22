@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Bilgi Yarışması</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<main>
+  <header>
+    <span class="badge">BİLGİNİ TEST ET</span>
+    <h1>Web Bilgi Yarışması</h1>
+    <p>Hazır yarışmayı oyna veya kendi quizini oluştur!</p>
+  </header>
+
+  <section class="panel" id="ayar">
+    <h2>Yarışma Ayarları</h2>
+
+    <p>
+      <label>
+        <input type="checkbox" id="karistir">
+        Şıkları karıştır
+      </label>
+    </p>
+
+    <p>
+      Soru başına süre:
+      <select id="sureSecim">
+        <option value="0">Süresiz</option>
+        <option value="10">10 saniye</option>
+        <option value="15">15 saniye</option>
+        <option value="30">30 saniye</option>
+      </select>
+    </p>
+
+    <p>
+      <label>
+        <input type="checkbox" id="kaydet" checked>
+        En yüksek puanı kaydet
+      </label>
+    </p>
+
+    <p id="rekor"></p>
+
+    <div class="row">
+      <button id="basla">Hazır Yarışmayı Başlat</button>
+      <button class="secondary" id="hazirQuiz" hidden>
+        Hazır yarışmaya dön
+      </button>
+    </div>
+  </section>
+
+  <section class="panel" id="quizOlustur">
+    <span class="badge">KENDİ QUIZİNİ OLUŞTUR</span>
+    <h2>Dosyadan Yeni Yarışma</h2>
+
+    <p class="yardim">
+      TXT dosyanı yükle, sorular otomatik okunsun
+      ve kendi yarışmanı oluştur!
+    </p>
+
+    <h3>Dosya formatı</h3>
+
+    <pre>Soru: Türkiye'nin başkenti neresidir?
+A) İstanbul
+B) Ankara
+C) İzmir
+D) Bursa
+Doğru: B
+
+Soru: 2 + 2 kaç eder?
+A) 3
+B) 4
+C) 5
+D) 6
+Doğru: B</pre>
+
+    <p class="yardim">
+      Her soru arasında boş satır bırak.
+      En az 2 şık ekle.
+    </p>
+
+    <button class="secondary" id="ornekIndir">
+      Örnek TXT dosyasını indir
+    </button>
+
+    <p>
+      <input type="file" id="quizDosya" accept=".txt,text/plain">
+    </p>
+
+    <p id="dosyaDurum">Henüz dosya seçilmedi.</p>
+
+    <button id="quizYukle" disabled>
+      Quizimi Oluştur
+    </button>
+
+    <p id="quizBilgi"></p>
+  </section>
+
+  <section class="panel" id="oyun">
+    <div class="row">
+      <strong id="quizBaslik">Yarışma</strong>
+      <span id="soruNo"></span>
+      <span id="sureKutu"></span>
+      <span id="puan">Puan: 0</span>
+    </div>
+
+    <div id="ilerleme">
+      <div id="cubuk"></div>
+    </div>
+
+    <p id="soru"></p>
+    <div id="siklar"></div>
+
+    <button id="sonraki" hidden>Sonraki Soru</button>
+  </section>
+
+  <section class="panel" id="sonuc">
+    <h2>Yarışma Tamamlandı!</h2>
+    <h3 id="sonucYazi"></h3>
+
+    <div class="row">
+      <button id="yeniden">Ana Ekrana Dön</button>
+      <button class="secondary" id="tekrar">Tekrar Oyna</button>
+    </div>
+  </section>
+</main>
+
+</body>
+</html>
