@@ -1,0 +1,164 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background: #f7f4ef;
+  color: #2b2118;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  max-width: 760px;
+  margin: 35px auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  margin: 8px 0;
+}
+
+header p,
+.yardim {
+  color: #76695d;
+}
+
+.panel {
+  background: white;
+  padding: 25px;
+  margin: 18px 0;
+  border-radius: 15px;
+  border: 1px solid #e8dfd4;
+  box-shadow: 0 5px 20px #00000008;
+}
+
+button {
+  border: 0;
+  border-radius: 9px;
+  padding: 12px 18px;
+  background: #493321;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: .85;
+}
+
+button:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+.secondary {
+  background: #eee5da;
+  color: #493321;
+}
+
+input,
+select {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+#oyun,
+#sonuc {
+  display: none;
+}
+
+#siklar {
+  display: grid;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.sik {
+  background: white;
+  color: #2b2118;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.dogru {
+  background: #dff3df !important;
+  border-color: green !important;
+}
+
+.yanlis {
+  background: #ffe3df !important;
+  border-color: red !important;
+}
+
+#ilerleme {
+  height: 8px;
+  background: #eee;
+  border-radius: 10px;
+  margin: 15px 0;
+  overflow: hidden;
+}
+
+#cubuk {
+  height: 100%;
+  width: 0;
+  background: #b48b62;
+  transition: width .3s;
+}
+
+#soru {
+  font-size: 21px;
+  font-weight: bold;
+  line-height: 1.5;
+}
+
+#dosyaDurum {
+  font-size: 14px;
+  color: #76695d;
+}
+
+.badge {
+  color: #94683d;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+pre {
+  background: #f7f4ef;
+  padding: 15px;
+  border-radius: 8px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 500px) {
+  body {
+    padding: 10px;
+  }
+
+  .panel {
+    padding: 17px;
+  }
+
+  .row button {
+    width: 100%;
+  }
+}
